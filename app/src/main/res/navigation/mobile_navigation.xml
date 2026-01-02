@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_journal">
+
+    <fragment
+        android:id="@+id/navigation_journal"
+        android:name="com.mindvault.fragments.JournalFragment"
+        android:label="@string/journal" />
+
+    <fragment
+        android:id="@+id/navigation_finance"
+        android:name="com.mindvault.fragments.FinanceFragment"
+        android:label="@string/finance" />
+
+    <fragment
+        android:id="@+id/navigation_chat"
+        android:name="com.mindvault.fragments.ChatFragment"
+        android:label="@string/chat" />
+
+</navigation>
+
