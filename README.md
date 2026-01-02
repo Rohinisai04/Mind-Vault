@@ -93,11 +93,6 @@ Security features like encrypted databases and backend proxy services can be add
 
 ---
 
-## 📷 Screenshots
-
-*(Add screenshots here if needed)*
-
----
 
 ## 📄 License
 
